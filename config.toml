@@ -101,7 +101,7 @@ enableEmoji = true
           # Gravatar 邮箱，用于优先在主页显示的头像
           gravatarEmail = ""
           # 主页显示头像的 URL
-          avatarURL = "/images/avatar.jpg"
+          avatarURL = "/images/avatar.webp"
           # 主页显示的网站副标题
           subtitle = "LOVE wat u do. Do it GREAT."
           # 是否为副标题显示打字机动画
@@ -220,7 +220,7 @@ enableEmoji = true
           # Gravatar 邮箱，用于优先在主页显示的头像
           gravatarEmail = ""
           # 主页显示头像的 URL
-          avatarURL = "/images/avatar.jpg"
+          avatarURL = "/images/avatar.webp"
           # 主页显示的网站副标题
           subtitle = "LOVE wat u do. Do it GREAT."
           # 是否为副标题显示打字机动画
